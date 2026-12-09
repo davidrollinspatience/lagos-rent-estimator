@@ -3,8 +3,7 @@
 An end-to-end machine learning web application that predicts fair annual residential rent (in Naira) across 18 Lagos neighbourhoods.
 
 * **Live Prediction App:** https://lagos-rent-estimator-hgwlugahaetzyybwyudrri.streamlit.app/
-* **Public Repository:** https://github.com
-
+* **Public Repository:** https://github.com/davidrollinspatience/lagos-rent-estimator
 ---
 
 ## 1. Project Question, User & Decision
